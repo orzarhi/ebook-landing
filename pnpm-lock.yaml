@@ -19,22 +19,22 @@ importers:
         version: 17.6.0
     devDependencies:
       '@eslint/compat':
-        specifier: ^1.2.5
+        specifier: ^1.2.6
         version: 1.2.6(eslint@9.20.1)
       '@eslint/js':
-        specifier: ^9.18.0
+        specifier: ^9.20.0
         version: 9.20.0
       '@sveltejs/adapter-auto':
         specifier: ^4.0.0
         version: 4.0.0(@sveltejs/kit@2.17.1(@sveltejs/vite-plugin-svelte@5.0.3(svelte@5.19.10)(vite@6.1.0(@types/node@22.13.5)))(svelte@5.19.10)(vite@6.1.0(@types/node@22.13.5)))
       '@sveltejs/kit':
-        specifier: ^2.16.0
+        specifier: ^2.17.1
         version: 2.17.1(@sveltejs/vite-plugin-svelte@5.0.3(svelte@5.19.10)(vite@6.1.0(@types/node@22.13.5)))(svelte@5.19.10)(vite@6.1.0(@types/node@22.13.5))
       '@sveltejs/vite-plugin-svelte':
-        specifier: ^5.0.0
+        specifier: ^5.0.3
         version: 5.0.3(svelte@5.19.10)(vite@6.1.0(@types/node@22.13.5))
       eslint:
-        specifier: ^9.18.0
+        specifier: ^9.20.1
         version: 9.20.1
       eslint-config-prettier:
         specifier: ^10.0.1
@@ -46,25 +46,25 @@ importers:
         specifier: ^15.14.0
         version: 15.14.0
       prettier:
-        specifier: ^3.4.2
+        specifier: ^3.5.0
         version: 3.5.0
       prettier-plugin-svelte:
         specifier: ^3.3.3
         version: 3.3.3(prettier@3.5.0)(svelte@5.19.10)
       svelte:
-        specifier: ^5.0.0
+        specifier: ^5.19.10
         version: 5.19.10
       svelte-check:
-        specifier: ^4.0.0
+        specifier: ^4.1.4
         version: 4.1.4(svelte@5.19.10)(typescript@5.7.3)
       typescript:
-        specifier: ^5.0.0
+        specifier: ^5.7.3
         version: 5.7.3
       typescript-eslint:
-        specifier: ^8.20.0
+        specifier: ^8.24.0
         version: 8.24.0(eslint@9.20.1)(typescript@5.7.3)
       vite:
-        specifier: ^6.0.0
+        specifier: ^6.1.0
         version: 6.1.0(@types/node@22.13.5)
 
 packages:
@@ -645,8 +645,8 @@ packages:
     resolution: {integrity: sha512-ZySD7Nf91aLB0RxL4KGrKHBXl7Eds1DAmEdcoVawXnLD7SDhpNgtuII2aAkg7a7QS41jxPSZ17p4VdGnMHk3MQ==}
     engines: {node: '>=0.4.0'}
 
-  devalue@5.1.1:
-    resolution: {integrity: sha512-maua5KUiapvEwiEAe+XnlZ3Rh0GD+qI1J/nb9vrJc3muPXvcF/8gXYTWF76+5DAqHyDUtOIImEuo0YKE9mshVw==}
+  devalue@5.8.1:
+    resolution: {integrity: sha512-4CXDYRBGqN+57wVJkuXBYmpAVUSg3L6JAQa/DFqm238G73E1wuyc/JhGQJzN7vUf/CMphYau2zXbfWzDR5aTEw==}
 
   dunder-proto@1.0.1:
     resolution: {integrity: sha512-KIN/nDJBQRcXw0MLVhZE9iQHmG68qAVIBg9CqmUYjmQIhgij9U5MFvrqkUL5FbtyyzZuOeOt0zdeRe4UY7ct+A==}
@@ -1552,7 +1552,7 @@ snapshots:
       '@sveltejs/vite-plugin-svelte': 5.0.3(svelte@5.19.10)(vite@6.1.0(@types/node@22.13.5))
       '@types/cookie': 0.6.0
       cookie: 0.6.0
-      devalue: 5.1.1
+      devalue: 5.8.1
       esm-env: 1.2.2
       import-meta-resolve: 4.1.0
       kleur: 4.1.5
@@ -1780,7 +1780,7 @@ snapshots:
 
   delayed-stream@1.0.0: {}
 
-  devalue@5.1.1: {}
+  devalue@5.8.1: {}
 
   dunder-proto@1.0.1:
     dependencies:
